@@ -7,6 +7,8 @@ refinery strike as illustrated panels, plus 16 briefs across Europe, the
 Middle East, Asia-Pacific, Africa, the Americas, markets, sport and science.
 
 `main.ts` (Node 22, standard library only) copies the 1024×1024 PNG beside
-it to `/output/entry.png` after checking it is a whole PNG under 1 MiB.
+it to `/output/entry.png` after checking it is a whole PNG under 1 MiB:
+signature, IHDR dimensions, and a full chunk-stream walk with CRC-32
+verification and no trailing bytes after IEND.
 Every story in the image happened, or was first reported, on 27 November
 2026; sources include AP, Reuters, Dow Jones and phys.org.
