@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/hajilok/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/hajilok/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
 # The World in One Day — Friday 27 November 2026
 
 A newspaper front page that sums up Friday 27 November 2026 in one image:
@@ -10,5 +14,8 @@ Middle East, Asia-Pacific, Africa, the Americas, markets, sport and science.
 it to `/output/entry.png` after checking it is a whole PNG under 1 MiB:
 signature, IHDR dimensions, and a full chunk-stream walk with CRC-32
 verification and no trailing bytes after IEND.
+
 Every story in the image happened, or was first reported, on 27 November
 2026; sources include AP, Reuters, Dow Jones and phys.org.
+
+Entry for the [make.fun bounty](https://make.fun/bounty/news-image-20261127): sum up 27 November's world news in one image.
